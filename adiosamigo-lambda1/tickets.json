@@ -1,0 +1,194 @@
+[
+ {
+  "id": "INC0010021",
+  "short": "Customers double-dialled after callback reconcile",
+  "desc": "Callback reconcile was run at about 3 PM IST on month-end. About 140 customers received two callbacks. Finance Ops stopped the run.",
+  "resolution": "Duplicates removed by Finance Ops. Advised to run only after the finance batch has locked the rows.",
+  "date": "2026-03-31",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010022",
+  "short": "Double calls to customers after early reconcile run",
+  "desc": "Second month-end in a row with double calls after the reconcile function was run before the batch lock. Customers complained to the contact centre.",
+  "resolution": "Reconcile re-run after 6.30pm IST for remaining rows. Root cause: ran too early.",
+  "date": "2026-04-30",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010025",
+  "short": "Month-end callbacks stuck in PENDING, queue age above 2 hours",
+  "desc": "Callback queue age metric above 2 hours. PENDING rows older than 2 hours in the callback table. Agents see no callbacks.",
+  "resolution": "Ran cb-reconcile with dryRun true first and noted the row count. Ran the real reconcile after 6.30pm IST. Queue cleared in about 10 minutes.",
+  "date": "2026-05-31",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010029",
+  "short": "Callbacks not reaching agents at month-end",
+  "desc": "Stuck callbacks reported by the Reception team. Same pattern as previous month-end.",
+  "resolution": "Same fix as the previous month-end. Closed after queue cleared.",
+  "date": "2026-06-30",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010031",
+  "short": "Callback queue backlog after month-end batch",
+  "desc": "Backlog of PENDING callbacks after the finance batch.",
+  "resolution": "Dry run, then reconcile after batch lock. No customer impact.",
+  "date": "2026-07-31",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010035",
+  "short": "Stuck callbacks, dry run first",
+  "desc": "Queue age high. Dry run of cb-reconcile showed 288 rows. Real run completed after the batch lock.",
+  "resolution": "Dry run first, row count noted, real run completed. Queue cleared.",
+  "date": "2026-08-31",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010039",
+  "short": "Callback reconcile dry run shows 612 rows, finance checked",
+  "desc": "Dry run returned 612 rows, much higher than usual. Checked with Finance Ops before running the real reconcile.",
+  "resolution": "Finance confirmed the batch was late. Reconcile run after confirmation.",
+  "date": "2026-09-30",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010043",
+  "short": "Month-end stuck callbacks again",
+  "desc": "Callbacks stuck at month-end. Reconcile run after 6.30pm IST as before.",
+  "resolution": "Reconcile run after 6.30pm IST. Queue cleared.",
+  "date": "2026-10-31",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010047",
+  "short": "Callback table PENDING rows month-end",
+  "desc": "PENDING rows in callback table at month-end, same symptom.",
+  "resolution": "Handled by the usual reconcile. No documentation linked.",
+  "date": "2026-11-30",
+  "topic": "monthend"
+ },
+ {
+  "id": "INC0010110",
+  "short": "Lex V2 intent update request 1",
+  "desc": "Request to update utterances and a fulfilment Lambda mapping for a Lex V2 bot.",
+  "resolution": "Updated in the test alias, then promoted after approval.",
+  "date": "2026-01-12",
+  "topic": "lex"
+ },
+ {
+  "id": "INC0010111",
+  "short": "Lex V2 intent update request 2",
+  "desc": "Request to update utterances and a fulfilment Lambda mapping for a Lex V2 bot.",
+  "resolution": "Updated in the test alias, then promoted after approval.",
+  "date": "2026-02-12",
+  "topic": "lex"
+ },
+ {
+  "id": "INC0010112",
+  "short": "Lex V2 intent update request 3",
+  "desc": "Request to update utterances and a fulfilment Lambda mapping for a Lex V2 bot.",
+  "resolution": "Updated in the test alias, then promoted after approval.",
+  "date": "2026-03-12",
+  "topic": "lex"
+ },
+ {
+  "id": "INC0010113",
+  "short": "Lex V2 intent update request 4",
+  "desc": "Request to update utterances and a fulfilment Lambda mapping for a Lex V2 bot.",
+  "resolution": "Updated in the test alias, then promoted after approval.",
+  "date": "2026-04-12",
+  "topic": "lex"
+ },
+ {
+  "id": "INC0010114",
+  "short": "Lex V2 intent update request 5",
+  "desc": "Request to update utterances and a fulfilment Lambda mapping for a Lex V2 bot.",
+  "resolution": "Updated in the test alias, then promoted after approval.",
+  "date": "2026-05-12",
+  "topic": "lex"
+ },
+ {
+  "id": "INC0010115",
+  "short": "Lex V2 intent update request 6",
+  "desc": "Request to update utterances and a fulfilment Lambda mapping for a Lex V2 bot.",
+  "resolution": "Updated in the test alias, then promoted after approval.",
+  "date": "2026-06-12",
+  "topic": "lex"
+ },
+ {
+  "id": "INC0010116",
+  "short": "Lex V2 intent update request 7",
+  "desc": "Request to update utterances and a fulfilment Lambda mapping for a Lex V2 bot.",
+  "resolution": "Updated in the test alias, then promoted after approval.",
+  "date": "2026-07-12",
+  "topic": "lex"
+ },
+ {
+  "id": "INC0010117",
+  "short": "Lex V2 intent update request 8",
+  "desc": "Request to update utterances and a fulfilment Lambda mapping for a Lex V2 bot.",
+  "resolution": "Updated in the test alias, then promoted after approval.",
+  "date": "2026-08-12",
+  "topic": "lex"
+ },
+ {
+  "id": "INC0010210",
+  "short": "Quarterly licence usage report 1",
+  "desc": "Request for the quarterly Amazon Connect licence and usage report.",
+  "resolution": "Report exported from the usage dashboard and shared with the account owner.",
+  "date": "2026-01-20",
+  "topic": "reports"
+ },
+ {
+  "id": "INC0010211",
+  "short": "Quarterly licence usage report 2",
+  "desc": "Request for the quarterly Amazon Connect licence and usage report.",
+  "resolution": "Report exported from the usage dashboard and shared with the account owner.",
+  "date": "2026-02-20",
+  "topic": "reports"
+ },
+ {
+  "id": "INC0010212",
+  "short": "Quarterly licence usage report 3",
+  "desc": "Request for the quarterly Amazon Connect licence and usage report.",
+  "resolution": "Report exported from the usage dashboard and shared with the account owner.",
+  "date": "2026-03-20",
+  "topic": "reports"
+ },
+ {
+  "id": "INC0010213",
+  "short": "Quarterly licence usage report 4",
+  "desc": "Request for the quarterly Amazon Connect licence and usage report.",
+  "resolution": "Report exported from the usage dashboard and shared with the account owner.",
+  "date": "2026-04-20",
+  "topic": "reports"
+ },
+ {
+  "id": "INC0010214",
+  "short": "Quarterly licence usage report 5",
+  "desc": "Request for the quarterly Amazon Connect licence and usage report.",
+  "resolution": "Report exported from the usage dashboard and shared with the account owner.",
+  "date": "2026-05-20",
+  "topic": "reports"
+ },
+ {
+  "id": "INC0010215",
+  "short": "Quarterly licence usage report 6",
+  "desc": "Request for the quarterly Amazon Connect licence and usage report.",
+  "resolution": "Report exported from the usage dashboard and shared with the account owner.",
+  "date": "2026-06-20",
+  "topic": "reports"
+ },
+ {
+  "id": "INC0010216",
+  "short": "Quarterly licence usage report 7",
+  "desc": "Request for the quarterly Amazon Connect licence and usage report.",
+  "resolution": "Report exported from the usage dashboard and shared with the account owner.",
+  "date": "2026-07-20",
+  "topic": "reports"
+ }
+]
